@@ -1,16 +1,30 @@
-## Hi there 👋
+# Olá, eu sou a Babí 🌸
 
-<!--
-**babisvr-code/babisvr-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedora apaixonada por criar experiências digitais que têm
+identidade própria — onde design e código se encontram.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📚 **BookFlow** — leitor de PDF mobile offline-first
+React Native · Expo · SQLite · pdf.js em WebView
+[ver repositório]
+
+🏠 **Cozy Hearth** — app de casal gamificado full-stack
+Next.js 16 · Prisma · PostgreSQL · Claude API · Vercel
+[ver repositório]
+
+✦ **Quem Sou Eu?** — autoconhecimento guiado por IA
+React · Firebase · Anthropic · Tailwind · PDF export
+[ver repositório]
+
+## Tecnologias
+
+React Native · Next.js · React · TypeScript
+SQLite · PostgreSQL · Firebase · Prisma
+Anthropic Claude API · Expo · Tailwind CSS
+UX/UI · Design Systems · Offline-first
+
+## Atualmente
+🎓 Engenharia de Software (UniCesumar)
+🔨 Desenvolvendo a Fase 7 do BookFlow (polish visual)
+🌱 Me aprofundando em UX/UI e design de interfaces
